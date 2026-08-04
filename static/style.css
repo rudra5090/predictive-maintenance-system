@@ -1,0 +1,103 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:#111;
+}
+
+/* Background Video */
+#bg-video{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    z-index:-1;
+}
+
+/* Home Page */
+.content{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    text-align:center;
+    color:white;
+}
+
+.content h1{
+    font-size:50px;
+    margin-bottom:20px;
+}
+
+.content p{
+    font-size:20px;
+    margin-bottom:20px;
+}
+
+/* Prediction Page */
+.container{
+    width:500px;
+    max-width:90%;
+    margin:50px auto;
+    padding:30px;
+    background:rgba(255, 255, 255, 0.297);
+    border-radius:8px;
+    box-shadow:0 0 20px rgba(5, 4, 4, 0.3);
+}
+
+.container h1{
+    text-align:center;
+    margin-bottom:20px;
+    color:#222;
+}
+
+label{
+    display:block;
+    margin-top:15px;
+    margin-bottom:5px;
+    font-weight:bold;
+}
+
+input{
+    width:100%;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:5px;
+    font-size:16px;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    margin-top:20px;
+    border:none;
+    border-radius:5px;
+    background:#007bff;
+    color:#fff;
+    font-size:18px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#0056b3;
+}
+
+h2{
+    text-align:center;
+    margin-top:20px;
+    color:rgb(241, 252, 241);
+}
+
+.error{
+    margin-top:16px;
+    color:#8b0000;
+    font-weight:bold;
+    text-align:center;
+}

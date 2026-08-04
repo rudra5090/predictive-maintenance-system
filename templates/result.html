@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Machine Failure Prediction</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<video autoplay muted loop playsinline id="bg-video">
+    <source src="{{ url_for('static', filename='video/background.mp4') }}" type="video/mp4">
+</video>
+
+<div class="container">
+    <h1>Machine Failure Prediction</h1>
+
+    <form method="POST" action="{{ url_for('predict') }}">
+        <label for="air_temp">Air Temperature (K)</label>
+        <input type="number" step="any" id="air_temp" name="air_temp" required>
+
+        <label for="process_temp">Process Temperature (K)</label>
+        <input type="number" step="any" id="process_temp" name="process_temp" required>
+
+        <label for="speed">Rotational Speed (RPM)</label>
+        <input type="number" step="any" id="speed" name="speed" required>
+
+        <label for="torque">Torque (Nm)</label>
+        <input type="number" step="any" id="torque" name="torque" required>
+
+        <label for="wear">Tool Wear (min)</label>
+        <input type="number" step="any" id="wear" name="wear" required>
+
+        <button type="submit">Predict</button>
+    </form>
+
+    {% if prediction %}
+        <h2>{{ prediction }}</h2>
+    {% endif %}
+
+    {% if error %}
+        <p class="error">{{ error }}</p>
+    {% endif %}
+</div>
+
+</body>
+</html>
